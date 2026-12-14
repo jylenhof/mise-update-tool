@@ -103,6 +103,10 @@ jobs:
         with:
           client-id: ${{ secrets.CLIENT_ID }}
           private-key: ${{ secrets.APP_PRIVATE_KEY }}
+          # Dependabot only obeys commands from actors with push access to
+          # the repository: without contents:write it replies "Sorry, only
+          # users with push access can use that command."
+          permission-contents: write
           # post the "@dependabot rebase" comment
           permission-pull-requests: write
 
