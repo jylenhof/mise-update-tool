@@ -6,14 +6,14 @@ action-validator = "0.9.0"
 "aqua:owenlamont/ryl" = "0.30.1"
 editorconfig-checker = "4.0.2"
 ghalint = "1.6.0"
-jactionlint = "2.7.1"
+jactionlint = "2.7.2"
 "pipx:commit-check" = { version = "2.27.0", uvx = true }
 "pipx:gh-action-pulse" = { version = "1.5.4", uvx = true }
 prek = "0.6.1"
 rumdl = "0.4.2"
 shellcheck = "0.12.0"
 shfmt = "3.15.0"
-tombi = "1.11.4"
+tombi = "1.12.0"
 uv = "0.13.15"
 zizmor = "1.33.1"
 
