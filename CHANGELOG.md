@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.0.5](https://github.com/jylenhof/mise-update-tool/compare/v1.0.4...v1.0.5) (2026-12-17)
+
+
+### Bug Fixes
+
+* **ci:** grant contents:write to the dependabot rebase token ([#224](https://github.com/jylenhof/mise-update-tool/issues/224)) ([3f30163](https://github.com/jylenhof/mise-update-tool/commit/3f301632921fbcf1df7019e8e8d51eec6711dc6e))
+
 ## [1.0.4](https://github.com/jylenhof/mise-update-tool/compare/v1.0.3...v1.0.4) (2026-08-17)
 
 
