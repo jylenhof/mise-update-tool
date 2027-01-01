@@ -2874,30 +2874,30 @@ var require_llhttp_simd_wasm = /* @__PURE__ */ __commonJSMin(((exports, module) 
 }));
 // node_modules/.aube/undici@6.29.1/node_modules/undici/lib/web/fetch/constants.js
 var require_constants$3 = /* @__PURE__ */ __commonJSMin(((exports, module) => {
-	var corsSafeListedMethods = [
+	var corsSafeListedMethods = /** @type {const} */ ([
 		"GET",
 		"HEAD",
 		"POST"
-	];
+	]);
 	var corsSafeListedMethodsSet = new Set(corsSafeListedMethods);
-	var nullBodyStatus = [
+	var nullBodyStatus = /** @type {const} */ ([
 		101,
 		204,
 		205,
 		304
-	];
-	var redirectStatus = [
+	]);
+	var redirectStatus = /** @type {const} */ ([
 		301,
 		302,
 		303,
 		307,
 		308
-	];
+	]);
 	var redirectStatusSet = new Set(redirectStatus);
 	/**
 	* @see https://fetch.spec.whatwg.org/#block-bad-port
 	*/
-	var badPorts = [
+	var badPorts = /** @type {const} */ ([
 		"1",
 		"7",
 		"9",
@@ -2980,12 +2980,12 @@ var require_constants$3 = /* @__PURE__ */ __commonJSMin(((exports, module) => {
 		"6679",
 		"6697",
 		"10080"
-	];
+	]);
 	var badPortsSet = new Set(badPorts);
 	/**
 	* @see https://w3c.github.io/webappsec-referrer-policy/#referrer-policies
 	*/
-	var referrerPolicy = [
+	var referrerPolicy = /** @type {const} */ ([
 		"",
 		"no-referrer",
 		"no-referrer-when-downgrade",
@@ -2995,63 +2995,63 @@ var require_constants$3 = /* @__PURE__ */ __commonJSMin(((exports, module) => {
 		"origin-when-cross-origin",
 		"strict-origin-when-cross-origin",
 		"unsafe-url"
-	];
+	]);
 	var referrerPolicySet = new Set(referrerPolicy);
-	var requestRedirect = [
+	var requestRedirect = /** @type {const} */ ([
 		"follow",
 		"manual",
 		"error"
-	];
-	var safeMethods = [
+	]);
+	var safeMethods = /** @type {const} */ ([
 		"GET",
 		"HEAD",
 		"OPTIONS",
 		"TRACE"
-	];
+	]);
 	var safeMethodsSet = new Set(safeMethods);
-	var requestMode = [
+	var requestMode = /** @type {const} */ ([
 		"navigate",
 		"same-origin",
 		"no-cors",
 		"cors"
-	];
-	var requestCredentials = [
+	]);
+	var requestCredentials = /** @type {const} */ ([
 		"omit",
 		"same-origin",
 		"include"
-	];
-	var requestCache = [
+	]);
+	var requestCache = /** @type {const} */ ([
 		"default",
 		"no-store",
 		"reload",
 		"no-cache",
 		"force-cache",
 		"only-if-cached"
-	];
+	]);
 	/**
 	* @see https://fetch.spec.whatwg.org/#request-body-header-name
 	*/
-	var requestBodyHeader = [
+	var requestBodyHeader = /** @type {const} */ ([
 		"content-encoding",
 		"content-language",
 		"content-location",
 		"content-type",
 		"content-length"
-	];
+	]);
 	/**
 	* @see https://fetch.spec.whatwg.org/#enumdef-requestduplex
 	*/
-	var requestDuplex = ["half"];
+	var requestDuplex = /** @type {const} */ (["half"]);
 	/**
 	* @see http://fetch.spec.whatwg.org/#forbidden-method
 	*/
-	var forbiddenMethods = [
+	var forbiddenMethods = /** @type {const} */ ([
 		"CONNECT",
 		"TRACE",
 		"TRACK"
-	];
+	]);
 	var forbiddenMethodsSet = new Set(forbiddenMethods);
-	var subresource = [
+	var subresource = /** @type {const} */ ([
 		"audio",
 		"audioworklet",
 		"font",
@@ -3064,7 +3064,7 @@ var require_constants$3 = /* @__PURE__ */ __commonJSMin(((exports, module) => {
 		"video",
 		"xslt",
 		""
-	];
+	]);
 	module.exports = {
 		subresource,
 		forbiddenMethods,
@@ -3791,6 +3791,7 @@ var require_util$6 = /* @__PURE__ */ __commonJSMin(((exports, module) => {
 			"sha512"
 		];
 		supportedHashes = crypto.getHashes().filter((hash) => possibleRelevantHashes.includes(hash));
+		/* c8 ignore next 3 */
 	} catch {}
 	function responseURL(response) {
 		const urlList = response.urlList;
@@ -14267,6 +14268,7 @@ var require_frame = /* @__PURE__ */ __commonJSMin(((exports, module) => {
 	var bufIdx = BUFFER_SIZE;
 	try {
 		crypto = require("node:crypto");
+		/* c8 ignore next 3 */
 	} catch {
 		crypto = { randomFillSync: function randomFillSync(buffer, _offset, _size) {
 			for (let i = 0; i < buffer.length; ++i) buffer[i] = Math.random() * 255 | 0;
@@ -14344,6 +14346,7 @@ var require_connection = /* @__PURE__ */ __commonJSMin(((exports, module) => {
 	var crypto;
 	try {
 		crypto = require("node:crypto");
+		/* c8 ignore next 3 */
 	} catch {}
 	/**
 	* @see https://websockets.spec.whatwg.org/#concept-websocket-establish
@@ -18493,8 +18496,6 @@ function withDefaults$1(oldEndpoint, newDefaults) {
 	});
 }
 var request = withDefaults$1(endpoint, defaults_default);
-/* v8 ignore next -- @preserve */
-/* v8 ignore else -- @preserve */
 // node_modules/.aube/@octokit+graphql@9.0.5/node_modules/@octokit/graphql/dist-bundle/index.js
 var VERSION$3 = "0.0.0-development";
 function _buildMessageForResponseErrors(data) {
@@ -18584,7 +18585,6 @@ function withCustomRequest(customRequest) {
 		url: "/graphql"
 	});
 }
-/* v8 ignore if -- @preserve */
 // node_modules/.aube/@octokit+auth-token@6.0.0/node_modules/@octokit/auth-token/dist-bundle/index.js
 var b64url = "(?:[a-zA-Z0-9_-]+)";
 var sep = "\\.";
