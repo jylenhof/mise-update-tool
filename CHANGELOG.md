@@ -1,5 +1,26 @@
 # Changelog
 
+## [1.1.1](https://github.com/jylenhof/mise-update-tool/compare/mise-update-tool-v1.1.0...mise-update-tool-v1.1.1) (2027-01-01)
+
+
+### Bug Fixes
+
+* **ci:** gate scheduled jobs to upstream and tune workflow runs ([#278](https://github.com/jylenhof/mise-update-tool/issues/278)) ([ea048a0](https://github.com/jylenhof/mise-update-tool/commit/ea048a0bdc5b4aa768e2e9ee7bd7578e0cf3de62))
+
+
+### Miscellaneous Chores
+
+* **deps-dev:** bump @biomejs/biome from 2.6.11 to 2.6.12 in the deps-npm group ([#273](https://github.com/jylenhof/mise-update-tool/issues/273)) ([e567e80](https://github.com/jylenhof/mise-update-tool/commit/e567e805c1489bc9415046443bb0879043fa4c61))
+* **deps-dev:** bump vite from 8.4.5 to 8.4.6 in the deps-npm group ([#279](https://github.com/jylenhof/mise-update-tool/issues/279)) ([e9a3482](https://github.com/jylenhof/mise-update-tool/commit/e9a3482dcc7afccb02f3969c15acad9fb201ed72))
+* **deps:** bump https://github.com/commit-check/commit-check from v2.28.0 to 2.29.0 ([#272](https://github.com/jylenhof/mise-update-tool/issues/272)) ([9474ce7](https://github.com/jylenhof/mise-update-tool/commit/9474ce7a75190518fc18e1993cee1f2cdf349a3c))
+* **deps:** bump jdx/mise-action from 5.6.2 to 5.7.0 in the deps-external group ([#276](https://github.com/jylenhof/mise-update-tool/issues/276)) ([3aaf174](https://github.com/jylenhof/mise-update-tool/commit/3aaf17457dc80db1d80041aeb9d605b63291eeb1))
+* update GitHub Actions references ([#274](https://github.com/jylenhof/mise-update-tool/issues/274)) ([9e67aee](https://github.com/jylenhof/mise-update-tool/commit/9e67aee671f51a752671b5e2f70abf0ba1270635))
+
+
+### Continuous Integration
+
+* **code-checks:** align mise cache and concurrency ([#277](https://github.com/jylenhof/mise-update-tool/issues/277)) ([8dedbd7](https://github.com/jylenhof/mise-update-tool/commit/8dedbd74b9a320381c7cb50f000bf54b1c15bbe0))
+
 ## [1.1.0](https://github.com/jylenhof/mise-update-tool/compare/mise-update-tool-v1.0.5...mise-update-tool-v1.1.0) (2026-12-29)
 
 
